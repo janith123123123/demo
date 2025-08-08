@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tasty Bites</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="jquery-3.7.1.js"></script>
+        
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <div id="branding">
+                    <h1>TASTY BITES</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href='index.html'>Home</a></li>
+                        <li><a href='about.html'>About</a></li>
+                        <li><a href='contactUs.html'>Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section id="showcase">
+            <div class="container">
+                <h1>Where Every Bite Feels <br>Like Home.</h1>
+                <p>Nel cuore della nostra panetteria, ogni pane racconta una storia di tradizione, passione e sapori autentici.</p>
+            </div>
+        </section>
+
+        <section id="section1">
+            <div class="container">
+               <h1>This Week's Specials</h1> 
+            </div>
+        </section>
+
+        <section id="section2">
+            <div class="card">
+                <img src="5.png" alt="food">
+                <div class="cardInfo">
+                    <p>Hamburger</p>
+                    <p style="color: red;">RS.400.00</p>
+                    <br>
+                    <form>
+                        <button type="submit" class="button">Add To Cart</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="7.png" alt="food">
+                <div class="cardInfo">
+                    <p>Wafel</p>
+                    <p style="color: red;">RS.100.00</p>
+                    <br>
+                    <form>
+                        <button type="submit" class="button">Add To Cart</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="6.png" alt="food">
+                <div class="cardInfo">
+                    <p>loaf of Bread</p>
+                    <p style="color: red;">RS.100.00</p>
+                    <br>
+                    <form>
+                        <button type="submit" class="button">Add To Cart</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="4.png" alt="food">
+                <div class="cardInfo">
+                    <p>Icing Cake</p>
+                    <p style="color: red;">RS.600.00</p>
+                    <br>
+                    <form>
+                        <button type="submit" class="button">Add To Cart</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="8.png" alt="food">
+                <div class="cardInfo">
+                    <p>Muffin</p>
+                    <p style="color: red;">RS.50.00</p>
+                    <br>
+                    <form>
+                        <button type="submit" class="button">Add To Cart</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="section3">
+            <div class="container">
+                <h1 id="section1"><u>Menu</u></h1>
+                <table border="1">
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>See Recipe Video</th>
+                    </tr>
+                    <tr>
+                        <td>Chocolate Chip Cookies</td>
+                        <td>Rs. 120</td>
+                        <td><a href='https://youtu.be/loqCY9b7aec?si=WvoNyDCKmRQJQlIO'>Video</a></td>
+                    </tr>
+                    <tr>
+                        <td>Butter Cake (1kg)</td>
+                        <td>Rs. 950</td>
+                        <td><a href='https://youtu.be/dr5vZ2E5848?si=8fXXG8-me88BQdoU'>Video</a></td>
+                    </tr>
+                    <tr>
+                        <td>Cheese Croissant</td>
+                        <td>Rs. 180</td>
+                        <td><a href='https://youtu.be/5_DEKjb2dNk?si=Dlp27b2_MOYgG4Ei'>Video</a></td>
+                    </tr>
+                    <tr>
+                        <td>Red Velvet Cupcake</td>
+                        <td>Rs. 150</td>
+                        <td><a href='https://youtu.be/d-LYPPl8VLk?si=IezOGTyzBqFDfazq'>Video</a></td>
+                    </tr>
+                    <tr>
+                        <td>Banana Bread (slice)</td>
+                        <td>Rs. 90</td>
+                        <td><a href='https://youtu.be/Ob8eL4mMOys?si=vdMR-lg8WNJMHqRH'>Video</a></td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+        <section id="section4">
+            
+                <h1 id="section1"><u>Soon Be Available In Our Stores</u></h1>
+                <ul>
+                    <li>French Baguette</li>
+                    <li>Cinnamon Roll</li>
+                    <li>Vanilla Sponge Cake (500g)</li>
+                    <li>Brownie (100g)</li>
+                    <li>Strawberry Tart </li>
+                </ul>
+        </section>
+
+        <script>
+            function toggleInfo() {
+            const info = document.getElementById('extra-info');
+            if (info.style.display === 'none') {
+                info.style.display = 'block';
+            } else {
+                info.style.display = 'none';
+            }
+            }
+        </script>
+
+        <script>
+            $(document).ready(function() {
+                $('.button').click(function(){
+                    alert('Item added to cart!');
+                });
+            });
+                
+        </script>
+
+        <footer>
+            <p id="extra-info" style="display: none;color: aliceblue;">We bake fresh items every morning using traditional methods and quality ingredients.</p>
+            <button onclick="toggleInfo()">More Info</button>
+            <p style="color: aliceblue;">&copy; 2023 Tasty Bites. All rights reserved.</p>
+        </footer>
+
+
+    </body>
+</html>
